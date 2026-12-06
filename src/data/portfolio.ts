@@ -169,8 +169,9 @@ export const portfolioData: PortfolioData = {
       dates: 'October 2026 – Present',
       location: 'New Brunswick, NJ',
       achievements: [
-        'Conducted a technical audit of published intracranial EEG research comparing Logistic Regression, SVM, and LSTM; reviewed t-SNE dimensionality reduction, ROC-AUC/F1 results, and validation across held-out sessions, identifying inconsistencies in temporal binning and input dimensions.',
-        'Designing an iEEG feature-selection pipeline using pyhctsa and elastic-net (L1/L2) logistic regression to predict later memory recall; investigating regional averaging and representative-electrode selection, targeting ~10 predictors from ~4,000 candidate features per electrode.',
+        'Built a reproducible Python ETL pipeline that aligned and resampled brain recordings (intracranial EEG), linked 1,800 word presentations across six sessions to recall outcomes, and verified source files with checksums.',
+        'Automated time-series feature extraction across 137,700 EEG traces using pyhctsa, evaluating 6,392 candidate features per trace. Added batch checkpoints so interrupted runs could resume from the last verified batch.',
+        'Benchmarked logistic regression, SVMs, tree ensembles, and neural networks on held-out sessions. For one participant, adding EEG band power to word position raised mean ROC-AUC from 0.590 to 0.662 for predicting word recall with logistic regression.',
       ],
       technologies: ['Python', 'pyhctsa', 'Machine Learning', 'Neural Data Analysis'],
     },
