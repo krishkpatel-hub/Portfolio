@@ -85,7 +85,7 @@ export function Projects({ projects, reducedMotion }: ProjectsProps) {
               <div className="mb-6 flex items-center justify-between gap-3 font-mono text-xs uppercase tracking-normal text-zinc-500">
                 <span>{String(index + 1).padStart(2, '0')} / {project.category}</span>
                 {project.award || project.status ? (
-                  <span className="rounded-full border border-white/12 px-3 py-1 text-zinc-400">{project.award ?? project.status}</span>
+                  <span className={`rounded-full border px-3 py-1 ${project.award ? 'border-[var(--warning)]/30 text-[var(--warning)] shadow-[0_0_18px_rgba(221,178,92,0.2)]' : 'border-white/12 text-zinc-400'}`}>{project.award ?? project.status}</span>
                 ) : null}
               </div>
 

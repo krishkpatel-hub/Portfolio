@@ -256,7 +256,7 @@ export const portfolioData: PortfolioData = {
   ],
   projects: [
     {
-      title: 'Air Modeler',
+      title: 'Handmade',
       category: 'Gesture & Voice-Controlled 3D Modeling',
       description:
         'A real-time Blender interface for hands-free 3D modeling using two-hand gestures and voice commands, with live geometry previews and recovery when hand tracking is lost.',
